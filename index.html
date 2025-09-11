@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miele del Nostro Apiario</title>
+    <title>Podere Barucci</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css"/>
 </head>
 <body>
 
 <header>
-    <h1>Miele del Nostro Apiario</h1>
-    <p>Dal fiore al barattolo, direttamente per te</p>
+    <h1>Podere Barucci</h1>
+    <p id="slogan"></p>
 </header>
 
 <section class="gallery">
@@ -49,6 +49,34 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/js/glightbox.min.js"></script>
 <script>
     const lightbox = GLightbox({});
+
+    // Frasi da scegliere
+    const frasi = [
+        "Senza le api non avremmo il miele, né gran parte dei frutti che rendono la nostra vita più ricca.",
+        "Le api lavorano instancabili, e ogni cucchiaino di miele è il frutto silenzioso di migliaia di voli quotidiani.",
+        "Gustando questo miele ricordati: le api donano molto più nutrimento al mondo di quanto noi immaginiamo.",
+        "Le api raccolgono polline, ma in realtà costruiscono biodiversità, equilibrio e vita per tutto il pianeta.",
+        "Dove ci sono api c’è futuro, perché da loro dipende la fioritura dei campi e la ricchezza delle stagioni.",
+        "Piccole e fragili, eppure le api sostengono l’intera catena alimentare che nutre uomini, animali e natura.",
+        "L’alveare è un esempio perfetto: cooperazione, ordine e armonia che generano vita e dolcezza per tutti.",
+        "Questo miele racchiude la luce del sole, raccolta dai fiori e trasformata in dolcezza grazie al lavoro delle api.",
+        "Senza fiori non esistono api, senza api non esistono frutti: proteggere i prati significa proteggere anche noi.",
+        "Proteggere le api vuol dire custodire il futuro, perché con loro difendiamo i raccolti e la nostra stessa vita.",
+        "Ogni barattolo di miele è una piccola enciclopedia della natura, scritta dalle api con voli invisibili.",
+        "Le api non lavorano per se stesse soltanto: il loro impegno diventa ricchezza condivisa con l’intero mondo.",
+        "Dove vola un’ape, la terra si rinnova, i fiori si aprono e la vita si moltiplica con silenziosa generosità.",
+        "La biodiversità non ha voce, ma ha il ronzio: quello delle api che mantengono l’equilibrio del nostro pianeta.",
+        "Questo miele è una carezza che viene da lontano, da migliaia di ali che battono insieme in armonia.",
+        "Dietro la dolcezza che assaggi ci sono prati fioriti, giornate di sole e l’instancabile lavoro delle api.",
+        "Un mondo senza api sarebbe un mondo senza colori, senza profumi e senza gran parte dei nostri alimenti.",
+        "Le api ci insegnano l’umiltà: ognuna lavora per l’alveare, e insieme costruiscono miracoli invisibili.",
+        "Ogni cucchiaio di miele è un invito a fermarsi, respirare e riconoscere l’importanza del lavoro silenzioso.",
+        "Le api ricordano che siamo tutti parte di una rete: ogni vita, anche piccola, sostiene l’intero pianeta.",
+        "L’alveare dimostra che la forza non è nell’individuo, ma nell’unione: così nascono la vita e la dolcezza."
+    ];
+
+    // Scegli una frase a caso
+    document.getElementById("slogan").innerText = frasi[Math.floor(Math.random() * frasi.length)];
 </script>
 
 </body>
